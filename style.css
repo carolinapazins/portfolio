@@ -1,0 +1,21 @@
+/* modo claro */
+:root {
+    --cor-fundo: #fff0f3;
+    --cor-superficie: #ffffff;
+    --cor-texto: #3b1f2b;
+    --cor-texto-suave: #7a5563;
+    --cor-destaque: #d6336c;
+    --cor-destaque-hover: #b82557;
+    --cor-borda: #f3d1db;
+}
+
+ /* Modo escuro */
+[data-theme="dark"] {
+  --cor-fundo: #1a0f12;
+  --cor-superficie: #261519;
+  --cor-texto: #f6e7ea;
+  --cor-texto-suave: #c9a3aa;
+  --cor-destaque: #e54655;
+  --cor-destaque-hover: #ff6b78;
+  --cor-borda: #3d2226;
+}
