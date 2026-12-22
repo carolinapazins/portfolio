@@ -19,3 +19,19 @@
   --cor-destaque-hover: #ff6b78;
   --cor-borda: #3d2226;
 }
+ 
+* {
+    box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  line-height: 1.6;
+}
+
+.menu-lateral {
+    position: fixed;
+}
